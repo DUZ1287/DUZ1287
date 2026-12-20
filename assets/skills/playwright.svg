@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="22" viewBox="0 0 112 22" role="img" aria-label="Playwright">
+<title>Playwright</title>
+<defs><linearGradient id="shine" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".15"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".13"/></linearGradient></defs>
+<rect width="112" height="22" rx="3" fill="#397A33"/><rect width="112" height="22" rx="3" fill="url(#shine)"/>
+<g transform="translate(5 3.5) scale(.625)"><path fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 5l7 2 1 9q-3 5-6 0zM6 10l2 .6M6 14l2 .5M13 5l9-2-1 10q-4 6-7 2zM15 8l1-.3m2-.4 1-.3M16 12q1.5 1 3-1"/></g>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="12" text-anchor="middle">
+<text x="65.5" y="16.2" fill="#000" opacity=".22" textLength="81" lengthAdjust="spacingAndGlyphs">PLAYWRIGHT</text>
+<text x="65.5" y="15.2" fill="#fff" textLength="81" lengthAdjust="spacingAndGlyphs">PLAYWRIGHT</text>
+</g></svg>

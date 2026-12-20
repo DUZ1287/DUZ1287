@@ -17,6 +17,32 @@
 - 💬 欢迎来聊 [Agent 工具调用](https://github.com/DUZ1287/FolioTern/issues)和[浏览器自动化](https://github.com/DUZ1287/WebAutoForm/issues)。
 - 🐈 橘猫负责盯着测试跑完，我负责修 Bug。<br clear="both">
 
+---
+
+<details open>
+<summary><strong>💻 主要技术知识</strong></summary>
+
+<p>
+<img src="./assets/skills/python.svg" alt="Python"> <img src="./assets/skills/sqlite.svg" alt="SQLite"> <img src="./assets/skills/pytest.svg" alt="Pytest"> <img src="./assets/skills/httpx.svg" alt="HTTPX"><br>
+<img src="./assets/skills/function-calling.svg" alt="Function Calling"> <img src="./assets/skills/playwright.svg" alt="Playwright"> <img src="./assets/skills/json.svg" alt="JSON"><br>
+<img src="./assets/skills/html5.svg" alt="HTML5"> <img src="./assets/skills/css.svg" alt="CSS"> <img src="./assets/skills/javascript.svg" alt="JavaScript"> <img src="./assets/skills/jinja.svg" alt="Jinja"><br>
+<img src="./assets/skills/git.svg" alt="Git"> <img src="./assets/skills/github.svg" alt="GitHub"> <img src="./assets/skills/docker.svg" alt="Docker"><br>
+<img src="./assets/skills/linux.svg" alt="Linux"> <img src="./assets/skills/powershell.svg" alt="PowerShell">
+</p>
+
+</details>
+
+<details open>
+<summary><strong>🧠 其他知识，持续学习</strong></summary>
+
+<p>
+<img src="./assets/skills/fastapi.svg" alt="FastAPI"> <img src="./assets/skills/llm.svg" alt="LLM"> <img src="./assets/skills/rag.svg" alt="RAG"><br>
+<img src="./assets/skills/mcp.svg" alt="MCP"> <img src="./assets/skills/agent-security.svg" alt="Agent Security"><br>
+<img src="./assets/skills/pytorch.svg" alt="PyTorch"> <img src="./assets/skills/deep-learning.svg" alt="Deep Learning"> <img src="./assets/skills/autograd.svg" alt="Autograd">
+</p>
+
+</details>
+
 ## ✍️ 最近的笔记
 
 - [PyTorch 入门 · 从自动微分到断点续训](https://github.com/DUZ1287/AI-Agent-Learning/blob/main/deep_learning_notes/ch02_pytorch_introduction.md)
