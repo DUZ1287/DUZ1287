@@ -49,6 +49,17 @@ h2 a,.links a,details a{color:var(--link);font-size:14px;gap:5px;font-weight:600
 h2 a{margin-left:auto}
 h2 a:hover,.links a:hover,details a:hover{text-decoration:underline;text-underline-offset:4px}
 .projects{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+#agent-learning{grid-column:1/-1;scroll-margin-top:22px}
+#agent-learning>p{min-height:0;margin-top:16px}
+.book{background:#505181}
+.weeks{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:18px 0;padding:21px 0;border-block:1px solid var(--line)}
+.weeks>div+div{border-left:1px solid var(--line);padding-left:24px}
+.weeks b{display:block;font:600 13px/1.6 var(--mono);color:var(--soft)}
+.weeks>div:last-child b{color:var(--spot)}
+.weeks>div>a{display:flex;align-items:center;gap:6px;font-weight:650;margin:4px 0}
+.weeks p{font-size:14px;color:var(--soft)}
+@media(max-width:900px){.weeks{grid-template-columns:1fr;gap:15px;padding:16px 0}.weeks>div+div{padding-left:0;border-left:0}.weeks>div>a{margin:1px 0}}
+@media(max-width:480px){#agent-learning h3{font-size:clamp(15px,4.8vw,21px)}#agent-learning .projectHead p{font-size:12px}#agent-learning h3 a{gap:5px}#agent-learning .app{width:38px}}
 article{padding:29px 31px 26px;background:var(--paper);border:1px solid var(--line);border-radius:16px;min-width:0}
 .app{width:54px;flex:none;border-radius:14px;padding:3px}
 .tern{background:#21665f;color:#8fdbce}
@@ -107,6 +118,9 @@ footer a:first-child{font:700 16px var(--mono);color:var(--fg)}
 }
 @page{size:A4;margin:12mm 15mm}
 @media print{
+ .weeks{display:none}
+ #agent-learning>p{margin:3px 0 0}
+ .block:not(.hero){padding:9px 0}
  :root,:root[data-theme=dark]{color-scheme:light;--bg:#fff;--paper:#fff;--fg:#171c29;--link:#145c54;--line:#d5d8d8;--soft:#454a52;--spot:#843921}
  body{font-size:10pt;line-height:1.5;print-color-adjust:exact;-webkit-print-color-adjust:exact}.wrap{width:100%}
  header,figure,.actions,article details,.plus,.top,.links,h1 svg,footer a:not(:first-child){display:none}

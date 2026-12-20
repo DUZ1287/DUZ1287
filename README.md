@@ -12,8 +12,8 @@
 
 - 🔭 我在做 [FolioTern](https://github.com/DUZ1287/FolioTern)，用它追踪新论文。
 - 🛠️ 我用 [WebAutoForm](https://github.com/DUZ1287/WebAutoForm) 自动填写网页表单。
-- 🌱 最近在学 **FastAPI、RAG 和 PyTorch**。
-- 📝 我把练习和笔记放在[九周学习计划](https://github.com/DUZ1287/AI-Agent-Learning)里。
+- 🌱 最近在学 **大语言模型、工具调用和 Agent 循环**。
+- 📝 我在 [AI-Agent-Learning](https://github.com/DUZ1287/AI-Agent-Learning) 记录九周学习计划，[这份笔记和代码](https://github.com/DUZ1287/DUZ1287/tree/main/AI-Agent-Learning)也能直接在这里看。
 - 💬 欢迎来聊 [Agent 工具调用](https://github.com/DUZ1287/FolioTern/issues)和[浏览器自动化](https://github.com/DUZ1287/WebAutoForm/issues)。
 - 🐈 橘猫负责盯着测试跑完，我负责修 Bug。<br clear="both">
 
@@ -43,11 +43,21 @@
 
 </details>
 
+## 📚 [AI-Agent-Learning](https://github.com/DUZ1287/AI-Agent-Learning) · 九周 Agent 开发实践
+
+我从 Python 和 HTTP 学起，目标是手写一个能查资料、调用工具、判断何时停止的研究助手。第 3 周的笔记从一个问题开始：**查询 GitHub Star 数时遇到超时，怎样让 Agent 如实说明哪些数据没查到？**
+
+- **第 1 周 · 主要练习已完成**　[Python 与 HTTP 笔记](https://github.com/DUZ1287/DUZ1287/tree/main/AI-Agent-Learning/week01_python_http) · [练习源码和样例](https://github.com/DUZ1287/DUZ1287/tree/main/AI-Agent-Learning/code/week01_python_http) · [5 个测试用例](https://github.com/DUZ1287/DUZ1287/blob/main/AI-Agent-Learning/code/week01_python_http/tests/test_scanner.py)
+- **第 2 周 · 调整到第 6 周补学**　[FastAPI、数据校验与数据库](https://github.com/DUZ1287/DUZ1287/tree/main/AI-Agent-Learning/week02_fastapi_database)
+- **第 3 周 · 进行中**　[大语言模型基础与 Agent 开发实践](https://github.com/DUZ1287/DUZ1287/blob/main/AI-Agent-Learning/week03_llm_agent/day01_1.1_llm_basics.md) · [工具调用与 Agent 循环提纲](https://github.com/DUZ1287/DUZ1287/tree/main/AI-Agent-Learning/week03_llm_agent)
+
+[查看本仓库收录的九周计划与学习资料](https://github.com/DUZ1287/DUZ1287/tree/main/AI-Agent-Learning) · [跟进学习仓库的最新进度](https://github.com/DUZ1287/AI-Agent-Learning)
+
 ## ✍️ 最近的笔记
 
 - [PyTorch 入门 · 从自动微分到断点续训](https://github.com/DUZ1287/AI-Agent-Learning/blob/main/deep_learning_notes/ch02_pytorch_introduction.md)
 - [深度学习入门 · 用计算图理解反向传播](https://github.com/DUZ1287/AI-Agent-Learning/blob/main/deep_learning_notes/ch01_introduction.md)
-- [Python 练习 · 用 5 个用例测试异常输入](https://github.com/DUZ1287/AI-Agent-Learning/blob/main/week01_python_http/tests/test_scanner.py)
+- [Python 练习 · 批处理中的异常记录与测试](https://github.com/DUZ1287/AI-Agent-Learning/blob/main/week01_python_http/notes/04_batch_and_tests.md)
 
 ## 🧑‍💻 我写的两个小工具
 

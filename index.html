@@ -25,7 +25,7 @@ try{if(localStorage.getItem('duz-theme')==='dark') document.documentElement.data
 <header>
  <div class="wrap bar">
   <a class="brand" href="#top"><img width="38" height="38" src="cat.svg" alt="">DUZ1287</a>
-  <nav aria-label="简历目录"><a href="#projects">项目</a><a href="#skills">技术</a><a href="#notes">笔记</a><a href="#awards">荣誉</a></nav>
+  <nav aria-label="简历目录"><a href="#projects">项目</a><a href="#agent-learning">Agent 学习</a><a href="#skills">技术</a><a href="#notes">笔记</a><a href="#awards">荣誉</a></nav>
   <div class="tools"><button id="mode" aria-label="深色模式" aria-pressed="false" title="切换明暗主题"><svg class="icon moon" aria-hidden="true"><use href="#moon"/></svg> <svg class="icon sun" aria-hidden="true"><use href="#sun"/></svg></button><button id="printCV" class="print"><svg class="icon print" aria-hidden="true"><use href="#print"/></svg> 打印简历</button></div>
  </div>
 </header>
@@ -89,6 +89,19 @@ try{if(localStorage.getItem('duz-theme')==='dark') document.documentElement.data
     </details>
     <div class="links"><a href="https://github.com/DUZ1287/WebAutoForm/blob/main/examples/conditional_form.json">配置示例 <svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/DUZ1287/WebAutoForm/blob/main/src/web_auto_form/runner.py">执行器源码 <svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/DUZ1287/WebAutoForm/blob/main/web_auto_form_tool.json">工具定义 <svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a></div>
    </article>
+   <article id="agent-learning">
+    <div class="projectHead">
+     <svg class="app book" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke-width="2.5" stroke="white" stroke-linejoin="round" stroke-linecap="round"><path d="M5 10Q16 8 24 14Q32 8 43 10V37Q32 35 24 40Q16 35 5 37ZM24 14V40"/><path d="M11 19l5 5-5 5m19 0h7" stroke="#ffda88"/></g></svg>
+     <div><h3><a href="https://github.com/DUZ1287/AI-Agent-Learning">AI-Agent-Learning <svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a></h3><p>九周 Agent 开发实践 · 第 3 周进行中</p></div>
+    </div>
+    <p>从 Python 和 HTTP 学起，目标是手写一个能连续调用工具的研究助手。我用 GitHub Star 数查询做例子，梳理请求超时时，程序如何避免让模型填入未经核实的数字。</p>
+    <div class="weeks">
+     <div><b>第 1 周 · 主要练习已完成</b><a href="https://github.com/DUZ1287/DUZ1287/tree/main/AI-Agent-Learning/week01_python_http">Python 与 HTTP <svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a><div class="links"><a href="https://github.com/DUZ1287/DUZ1287/tree/main/AI-Agent-Learning/code/week01_python_http">源码与样例 <svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/DUZ1287/DUZ1287/blob/main/AI-Agent-Learning/code/week01_python_http/tests/test_scanner.py">5 个测试 <svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a></div></div>
+     <div><b>第 2 周 · 第 6 周补学</b><a href="https://github.com/DUZ1287/DUZ1287/tree/main/AI-Agent-Learning/week02_fastapi_database">FastAPI 与数据库提纲 <svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a><p>路由、数据校验与持久化</p></div>
+     <div><b>第 3 周 · 进行中</b><a href="https://github.com/DUZ1287/DUZ1287/blob/main/AI-Agent-Learning/week03_llm_agent/day01_1.1_llm_basics.md">大语言模型与 Agent 实践 <svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a><div class="links"><a href="https://github.com/DUZ1287/DUZ1287/tree/main/AI-Agent-Learning/week03_llm_agent">工具调用与 Agent 循环提纲 <svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a></div></div>
+    </div>
+    <div class="links"><a href="https://github.com/DUZ1287/DUZ1287/tree/main/AI-Agent-Learning">九周计划与学习资料 <svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/DUZ1287/AI-Agent-Learning">学习仓库最新进度 <svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+   </article>
   </div>
  </section>
  <section id="skills" class="block">
@@ -122,7 +135,7 @@ try{if(localStorage.getItem('duz-theme')==='dark') document.documentElement.data
   <h2><small>03</small>学习笔记<a href="https://github.com/DUZ1287/AI-Agent-Learning">九周学习计划 <svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a></h2>
   <a class="row" href="https://github.com/DUZ1287/AI-Agent-Learning/blob/main/deep_learning_notes/ch02_pytorch_introduction.md"><span>PyTorch</span>从自动微分到断点续训 <svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
   <a class="row" href="https://github.com/DUZ1287/AI-Agent-Learning/blob/main/deep_learning_notes/ch01_introduction.md"><span>深度学习</span>用计算图理解反向传播 <svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
-  <a class="row" href="https://github.com/DUZ1287/AI-Agent-Learning/blob/main/week01_python_http/tests/test_scanner.py"><span>Python</span>用 5 个用例测试异常输入 <svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+  <a class="row" href="https://github.com/DUZ1287/AI-Agent-Learning/blob/main/week01_python_http/notes/04_batch_and_tests.md"><span>Python</span>批处理中的异常记录与测试 <svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
  </section>
  <section id="awards" class="block">
   <h2><small>04</small>竞赛与荣誉</h2>
